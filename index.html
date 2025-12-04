@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookHaven - Surga Pecinta Novel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="https://cdn-icons-png.flaticon.com/512/3389/3389081.png" alt="Logo" class="logo-img">
+            
+            <div class="logo-text">BookHaven</div>
+        </div>
+        
+        <div class="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Rekomendasi Novel Trending & Populer</h1>
+        <p>Temukan kisah terbaikmu dari Drama hingga Thriller.</p>
+        
+        <div class="filter-container">
+            <label for="genre-select">Pilih Genre:</label>
+            <select id="genre-select">
+                <option value="all">Semua Genre</option>
+                <option value="drama">Drama</option>
+                <option value="romantis">Romantis</option>
+                <option value="action">Action</option>
+                <option value="thriller">Thriller</option>
+            </select>
+        </div>
+    </section>
+
+    <main class="container">
+        <div id="book-grid" class="book-grid">
+            </div>
+    </main>
+
+    <div id="book-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img-container">
+                    <img id="modal-img" src="" alt="Cover Buku">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modal-title">Judul Buku</h2>
+                    <span id="modal-genre" class="badge">Genre</span>
+                    <p id="modal-desc">Deskripsi buku...</p>
+                    <div class="price-tag" id="modal-price">Rp 0</div>
+                    
+                    <div class="reviews-section">
+                        <h3>Review Pembaca:</h3>
+                        <div id="modal-reviews"></div>
+                    </div>
+                    
+                    <button class="buy-btn" onclick="addToCart()">Masukkan Keranjang <i class="fas fa-cart-plus"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 BookHaven. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
